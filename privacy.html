@@ -85,9 +85,9 @@
 <main>
   <p class="brand">PresaleRadar</p>
   <h1>Privacy Policy</h1>
-  <p class="dates">Effective October 5, 2026 · Last updated November 14, 2026</p>
+  <p class="dates">Effective October 5, 2026 · Last updated December 3, 2026</p>
 
-  <p>PresaleRadar is an Android app that finds concert presales for the artists you listen to.
+  <p>PresaleRadar is an app for Android and iPhone that finds concert presales for the artists you listen to.
   It has no accounts, no ads and no analytics. This page explains what the app reads, what
   leaves your phone, who receives it, how long it is kept and how to delete it.</p>
 
@@ -106,20 +106,27 @@
 
   <h2>What the app reads on your phone</h2>
   <ul>
-    <li><strong>Your music library.</strong> With your permission, the app reads the names of
+    <li><strong>Your music library, on Android.</strong> With your permission, the app reads the names of
     folders and audio files in your Music and Download folders (including on an SD card), and in
     any folder you choose, to
     work out which artists you listen to. Only the resulting artist names are used, and your files
     stay on the phone. When a name comes from a file name such as "Artist - Song.mp3", the app checks
     just the artist part with Ticketmaster to confirm it is a real artist.</li>
+    <li><strong>Apple Music, on iPhone.</strong> If you tap Import from Apple Music and allow
+    access, the app reads the artist names and play counts of the songs in your Apple Music
+    library, and the artists of songs you recently played on Apple Music, which Apple sends to your
+    phone. This happens on your phone. When a name lists several artists, such as "Artist A,
+    Artist B &amp; Artist C", the app checks that name with Ticketmaster to see whether it is one act
+    or several. The app shows you the list, and only the artists you choose to add are kept. From then on they are used like any artist you add yourself, as described
+    below. Nothing else from your library is used or uploaded.</li>
     <li><strong>Screenshots you pick.</strong> When you import screenshots (for example, a list of
     your top artists), the app reads the text in them using Google ML Kit, which runs on your phone.
     The images and their text are not uploaded. ML Kit sends Google performance information,
-    such as device model, Android version, image size and processing time.</li>
+    such as device model, operating system version, image size and processing time.</li>
     <li><strong>Your location, only when you ask.</strong> If you tap "Use my current location",
     the app takes a single reading. There is no background tracking. The reading is rounded to
     about 1.5 miles and turned into a city name by your phone's built-in geocoding service, which
-    Google provides on most Android phones. You can type a city or ZIP code instead: our server
+    Google provides on most Android phones and Apple provides on iPhone. You can type a city or ZIP code instead: our server
     looks it up in a table of US ZIP codes and doesn't store it. Only if our server can't find it,
     and you have allowed location access, does the phone's geocoding service try instead.</li>
     <li><strong>Stored on your phone.</strong> Your settings, artist list and recent results are
@@ -155,8 +162,9 @@
           <td>SeatGeek results are cached for about a day, by artist and area, not linked to you</td>
         </tr>
         <tr>
-          <td>Artist names you search for, names read from your screenshots, and possible artist
-          names taken from music file names</td>
+          <td>Artist names you search for, names read from your screenshots, possible artist
+          names taken from music file names, and Apple Music artist names that list several
+          artists</td>
           <td>Ticketmaster</td>
           <td>To look up and confirm artist names</td>
           <td>Not stored by us</td>
@@ -177,7 +185,8 @@
         </tr>
         <tr>
           <td>The alert itself (artist, venue, presale time) and your notification token</td>
-          <td>Expo and Google Firebase Cloud Messaging</td>
+          <td>Expo, then Google Firebase Cloud Messaging (Android) or Apple Push Notification
+          service (iPhone)</td>
           <td>To deliver the notification to your phone</td>
           <td>Under their policies</td>
         </tr>
@@ -209,10 +218,14 @@
     <li><strong>Google</strong> provides notification delivery (Firebase Cloud Messaging), on-device
     text recognition (ML Kit) and Android geocoding.
     <a href="https://policies.google.com/privacy">Privacy policy</a></li>
+    <li><strong>Apple</strong> provides notification delivery on iPhone (Apple Push Notification
+    service), iPhone geocoding and, if you import from Apple Music, your library and recent plays
+    to your phone. <a href="https://www.apple.com/legal/privacy/">Privacy policy</a></li>
   </ul>
   <p>When you open a concert, the ticket seller's website opens in your browser, and its own
-  privacy policy applies there. If you tap Add to calendar on a presale, the artist, presale and
-  show details open in Google Calendar so you can save them, and Google's privacy policy applies
+  privacy policy applies there. If you tap + Calendar on a presale, the artist, presale and
+  show details open in your phone's own calendar on iPhone, and nothing is sent to us. On
+  Android they open in Google Calendar so you can save them, and Google's privacy policy applies
   there. If you choose to share the app's debug report, it contains your
   artist list, city name and app diagnostics, and goes only where you send it.</p>
   <p>We don't sell personal information, and we don't share it with advertisers or data
@@ -226,7 +239,7 @@
     <li><strong>Uninstall the app</strong> to remove everything stored on your phone. If alerts
     were on, our server deletes your data the next time a notification can't be delivered, or at
     the latest 180 days after you last opened the app.</li>
-    <li><strong>Change permissions</strong> any time in Android settings. The app still works
+    <li><strong>Change permissions</strong> any time in your phone's settings. The app still works
     without them: you can type artists in and enter a city instead of sharing your location.</li>
     <li><strong>Ask us.</strong> Because there are no accounts, we can't look up your data by name or
     email. Turning alerts off is the fastest way to delete it, but you are welcome to contact us
